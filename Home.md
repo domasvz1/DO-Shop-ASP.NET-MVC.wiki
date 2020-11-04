@@ -27,3 +27,6 @@ Then, according to a forums.asp.net answer, add the System.Core assembly referen
     <httpRuntime targetFramework="4.7.1" />
     <!-- ... ... -->
   </system.web>
+***
+
+
