@@ -20,6 +20,7 @@ Then, according to a forums.asp.net answer, add the System.Core assembly referen
 `<system.web>`
 
    `<compilation debug="true" targetFramework="4.7.1">`
+
       `<assemblies>`
 
         `<add assembly="System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" /`
