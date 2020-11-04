@@ -17,6 +17,7 @@ Welcome to the DO-Shop-ASP.NET-MVC wiki! Here I will be posting some issues that
 Then, according to a forums.asp.net answer, add the System.Core assembly reference in main web.config (not the one under Views):
 
 `<system.web>`
+
    `<compilation debug="true" targetFramework="4.7.1">`
       `<assemblies>`
         `<add assembly="System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" /`
