@@ -32,7 +32,7 @@ Then, according to a forums.asp.net answer, add the System.Core assembly referen
       `</assemblies>`
 
 
-    `</compilation>`
+  `</compilation>`
 
     `<httpRuntime targetFramework="4.7.1" />`
     `<!-- ... ... -->`
