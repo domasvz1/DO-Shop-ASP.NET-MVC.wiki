@@ -23,7 +23,7 @@ Then, according to a forums.asp.net answer, add the System.Core assembly referen
         <add assembly="System.Data.Linq, Version=4.0.0.0, Culture=neutral, PublicKeyToken=B77A5C561934E089" />
         <add assembly="System.Web.Mvc, Version=5.2.3.0, Culture=neutral, PublicKeyToken=31BF3856AD364E35" />
       </assemblies>
-    </compilation>``
+    </compilation>
     <httpRuntime targetFramework="4.7.1" />
     <!-- ... ... -->
   </system.web>``
